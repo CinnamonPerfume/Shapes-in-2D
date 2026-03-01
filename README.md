@@ -16,7 +16,7 @@ the three decimal numbers do not form a valid triangle (triangle inequality),
 both sides of a rectangle are the same (i.e., the shape is indeed a square).
 
 Sample program runs:
-
+<pre>
 Shape #1
 S 4.5
 Shape #2
@@ -78,3 +78,4 @@ Invalid input.
 Shape #1
 R 1 abcd
 Invalid input.
+</pre>
