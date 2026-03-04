@@ -1,3 +1,5 @@
+Written: 23/10/2021
+
 The task is to develop a program that compares the areas and perimeters of two given shapes.
 
 There are given two planar shapes in the input. A shape may be any of:
